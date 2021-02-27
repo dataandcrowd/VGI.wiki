@@ -1,1 +1,1 @@
-Welcome to the VGI wiki!
+Welcome to the Crowdsourcing wiki!
